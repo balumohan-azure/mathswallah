@@ -1,0 +1,11 @@
+{
+  "name": "math-tuition-app",
+  "private": true,
+  "scripts": {
+    "extract-pdfs": "node scripts/extract-pdfs.js",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}
